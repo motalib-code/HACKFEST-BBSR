@@ -1,0 +1,7 @@
+{
+  "name": "SmartChef AI",
+  "description": "An AI-powered kitchen assistant that reduces food waste by analyzing your fridge contents and generating personalized Indian-inspired recipes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
